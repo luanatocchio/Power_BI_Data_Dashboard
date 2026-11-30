@@ -6,7 +6,7 @@ This dashboard was created for **Job Seekers, Job Transitioners, and Job Swapper
 
 ### Dashboard File
 
-You can find the file for the dashboard here: [`Data_Jobs_Dashboard.pbix`](https://app.powerbi.com/groups/me/reports/f816c26e-c0b2-4355-ad2a-fe711fa6e035/1219eb89b5923282a705?language=pt-BR&experience=power-bi).
+You can find the file for the dashboard here: [`Data_Jobs_Dashboard.pbix`](Data_Jobs_Dashboard.pbix).
 
 ## Skills Showcased
 
